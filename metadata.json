@@ -1,0 +1,6 @@
+{
+  "name": "SURAKSHA AI 2.0",
+  "description": "AI-powered intelligent defence surveillance & threat monitoring research prototype featuring real-time object detection, multi-object tracking, virtual restricted zones, and incident reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
